@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Relevamiento · Catálogo dinámico · NM Commerce</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Hanken+Grotesk:wght@400;500;600&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/formulario/formulario.css">
+</head>
+<body>
+<div class="glow" aria-hidden="true"></div>
+<header class="top">
+  <a href="/" class="brand"><span class="n">N</span><span class="m">M</span><span class="word">COMMERCE</span></a>
+</header>
+
+<main class="wrap">
+  <p class="tag"><span class="dot"></span>FORMULARIO DE RELEVAMIENTO · CATÁLOGO DINÁMICO</p>
+  <h1>Contanos tu negocio. <em>Nosotros lo ordenamos.</em></h1>
+  <p class="lead">Lo que respondas acá es la base de lo que vamos a entregarte. Tomate tu tiempo: lo que no sepas, dejalo en blanco y lo vemos en la sesión de 30 minutos. Tus respuestas se guardan en este navegador mientras completás.</p>
+  <nav class="toc" aria-label="Secciones"><ol><li><a href="#s1">Sobre vos y el negocio</a></li><li><a href="#s2">Contacto</a></li><li><a href="#s3">Marca</a></li><li><a href="#s4">Mensajes automáticos</a></li><li><a href="#s5">Dirección del sitio</a></li><li><a href="#s6">Inventario actual</a></li><li><a href="#s7">Cómo se describe cada producto</a></li><li><a href="#s8">Precios</a></li><li><a href="#s9">Fotos</a></li><li><a href="#s10">Venta</a></li><li><a href="#s11">Mantenimiento</a></li><li><a href="#s12">Cómo medimos el antes</a></li><li><a href="#s13">Fotos, textos y cierre</a></li></ol></nav>
+  <form name="relevamiento-catalogo-dinamico" method="POST" action="/formulario/gracias/" data-netlify="true" netlify-honeypot="bot-field" enctype="multipart/form-data" data-autosave="relevamiento-catalogo-dinamico">
+    <input type="hidden" name="form-name" value="relevamiento-catalogo-dinamico">
+    <p class="hp"><label>No completar: <input name="bot-field"></label></p>
+<section class="block" id="s1">
+<div class="block-head"><span class="num">01</span><h2>Sobre vos y el negocio</h2></div>
+<div class="field"><label for="negocio">Nombre del negocio, tal como querés que aparezca <span class="req" aria-hidden="true">*</span></label><input type="text" id="negocio" name="negocio" required></div>
+<div class="field"><label for="nombre">Tu nombre <span class="req" aria-hidden="true">*</span></label><input type="text" id="nombre" name="nombre" required></div>
+<div class="field"><label for="aprobador">Quién aprueba la entrega, si es otra persona</label><input type="text" id="aprobador" name="aprobador" placeholder="Nombre y rol (opcional)"></div>
+<div class="field"><label for="que_haces">Contanos en dos o tres frases qué hacés y para quién <span class="req" aria-hidden="true">*</span></label><textarea id="que_haces" name="que_haces" rows="3" required></textarea></div>
+<div class="field"><label for="diferencial">Qué te diferencia de otros que hacen lo mismo</label><textarea id="diferencial" name="diferencial" rows="3"></textarea></div>
+<div class="field"><label for="zona">Ciudad o zona donde trabajás <span class="req" aria-hidden="true">*</span></label><input type="text" id="zona" name="zona" required></div>
+<div class="field"><label for="local">Si tenés local físico: dirección y horarios</label><textarea id="local" name="local" rows="2" placeholder="Opcional"></textarea></div>
+</section>
+<section class="block" id="s2">
+<div class="block-head"><span class="num">02</span><h2>Contacto</h2></div>
+<div class="field"><label for="whatsapp">Número de WhatsApp al que tienen que llegar las consultas <span class="req" aria-hidden="true">*</span></label><input type="tel" id="whatsapp" name="whatsapp" placeholder="Con código de área, ej. 341 555 1234" required></div>
+<fieldset class="field"><legend>Ese WhatsApp es… <span class="req" aria-hidden="true">*</span></legend><div class="choices"><label class="choice"><input type="radio" name="whatsapp_tipo" value="Business" required><span>Business</span></label><label class="choice"><input type="radio" name="whatsapp_tipo" value="Personal"><span>Personal</span></label><label class="choice"><input type="radio" name="whatsapp_tipo" value="No sé"><span>No sé</span></label></div></fieldset>
+<div class="field"><label for="mail">Mail donde querés recibir avisos <span class="req" aria-hidden="true">*</span></label><input type="email" id="mail" name="mail" required></div>
+<div class="field"><label for="instagram">Usuario de Instagram</label><input type="text" id="instagram" name="instagram" placeholder="@tunegocio"></div>
+<div class="field"><label for="otras_redes">Otras redes que uses</label><input type="text" id="otras_redes" name="otras_redes" placeholder="Opcional"></div>
+</section>
+<section class="block" id="s3">
+<div class="block-head"><span class="num">03</span><h2>Marca</h2></div>
+<fieldset class="field"><legend>Tenés logo? <span class="req" aria-hidden="true">*</span></legend><div class="choices"><label class="choice"><input type="radio" name="logo_estado" value="Sí, lo subo acá" required><span>Sí, lo subo acá</span></label><label class="choice"><input type="radio" name="logo_estado" value="Sí, lo mando a la carpeta compartida"><span>Sí, lo mando a la carpeta compartida</span></label><label class="choice"><input type="radio" name="logo_estado" value="No tengo"><span>No tengo</span></label></div></fieldset>
+<div class="field"><label for="logo">Subí tu logo</label><p class="help">Ideal PNG con fondo transparente o SVG. Máximo 8 MB.</p><input type="file" id="logo" name="logo" accept=".png,.svg,.jpg,.jpeg,.pdf"></div>
+<div class="field"><label for="colores">Colores de tu marca</label><p class="help">Si no los tenés definidos, contanos qué colores te representan o pasanos una cuenta o web cuyo estilo te guste.</p><textarea id="colores" name="colores" rows="3"></textarea></div>
+<div class="field"><label for="tipografias">Tipografías de tu marca</label><input type="text" id="tipografias" name="tipografias" placeholder="Opcional"></div>
+<fieldset class="field"><legend>Cómo le hablás a tus clientes <span class="req" aria-hidden="true">*</span></legend><div class="choices"><label class="choice"><input type="radio" name="tono" value="De vos, relajado" required><span>De vos, relajado</span></label><label class="choice"><input type="radio" name="tono" value="De vos, profesional"><span>De vos, profesional</span></label><label class="choice"><input type="radio" name="tono" value="De usted"><span>De usted</span></label><label class="choice other"><input type="radio" name="tono" value="Otro"><span>Otro</span><input type="text" name="tono_otro" class="other-text" placeholder="Cuál"></label></div></fieldset>
+<div class="field"><label for="referencias">Dos o tres sitios o perfiles que te gusten, y qué te gusta de cada uno</label><textarea id="referencias" name="referencias" rows="3" placeholder="Opcional"></textarea></div>
+</section>
+<section class="block" id="s4">
+<div class="block-head"><span class="num">04</span><h2>Mensajes automáticos</h2></div>
+<div class="field"><label for="bienvenida">Mensaje de bienvenida en WhatsApp</label><p class="help">Te dejamos una propuesta. Cambiala si querés.</p><textarea id="bienvenida" name="bienvenida" rows="2">Gracias por comunicarte con [negocio], en breve respondemos tu consulta.</textarea></div>
+<div class="field"><label for="horario_respuesta">Horario en el que respondés consultas <span class="req" aria-hidden="true">*</span></label><input type="text" id="horario_respuesta" name="horario_respuesta" placeholder="Ej. lunes a viernes de 9 a 18" required></div>
+</section>
+<section class="block" id="s5">
+<div class="block-head"><span class="num">05</span><h2>Dirección del sitio</h2></div>
+<div class="field"><label for="subdominio">Qué nombre querés para tu dirección <span class="req" aria-hidden="true">*</span></label><p class="help">Corto, en minúsculas, sin espacios ni tildes.</p><div class="suffix-wrap"><input type="text" id="subdominio" name="subdominio" placeholder="tunegocio" required pattern="[a-z0-9\-]+" autocapitalize="off" spellcheck="false" data-slug><span class="suffix">.nmcatalogo.com</span></div></div>
+<fieldset class="field"><legend>Tenés dominio propio y lo querés usar? <span class="req" aria-hidden="true">*</span></legend><div class="choices"><label class="choice"><input type="radio" name="dominio_propio" value="No, uso la dirección de NM" required><span>No, uso la dirección de NM</span></label><label class="choice"><input type="radio" name="dominio_propio" value="Sí (es un adicional)"><span>Sí (es un adicional)</span></label></div></fieldset>
+<div class="field"><label for="dominio_cual">Cuál es tu dominio</label><input type="text" id="dominio_cual" name="dominio_cual" placeholder="Solo si respondiste que sí"></div>
+</section>
+<section class="block" id="s6">
+<div class="block-head"><span class="num">06</span><h2>Inventario actual</h2></div>
+<fieldset class="field"><legend>Cómo llevás hoy el stock <span class="req" aria-hidden="true">*</span></legend><div class="choices"><label class="choice"><input type="radio" name="stock_hoy" value="Excel" required><span>Excel</span></label><label class="choice"><input type="radio" name="stock_hoy" value="Google Sheets"><span>Google Sheets</span></label><label class="choice"><input type="radio" name="stock_hoy" value="Cuaderno o de memoria"><span>Cuaderno o de memoria</span></label><label class="choice"><input type="radio" name="stock_hoy" value="Otro sistema"><span>Otro sistema</span></label></div></fieldset>
+<div class="field"><label for="stock_link">Si es una planilla, compartinos el link</label><input type="text" id="stock_link" name="stock_link" placeholder="https:// (opcional)"></div>
+<div class="field"><label for="cant_productos">Cuántos productos distintos tenés publicados en un momento normal <span class="req" aria-hidden="true">*</span></label><select id="cant_productos" name="cant_productos" required><option value="" disabled selected>Elegí una opción</option><option>Menos de 30</option><option>Entre 30 y 100</option><option>Entre 100 y 300</option><option>Más de 300</option></select></div>
+<fieldset class="field"><legend>Cada cuánto entra y sale mercadería <span class="req" aria-hidden="true">*</span></legend><div class="choices"><label class="choice"><input type="radio" name="rotacion" value="Todos los días" required><span>Todos los días</span></label><label class="choice"><input type="radio" name="rotacion" value="Varias veces por semana"><span>Varias veces por semana</span></label><label class="choice"><input type="radio" name="rotacion" value="Una vez por semana"><span>Una vez por semana</span></label><label class="choice"><input type="radio" name="rotacion" value="Menos"><span>Menos</span></label></div></fieldset>
+<div class="field"><label for="quien_carga">Quién va a cargar y actualizar la planilla <span class="req" aria-hidden="true">*</span></label><input type="text" id="quien_carga" name="quien_carga" placeholder="Vos u otra persona" required></div>
+</section>
+<section class="block" id="s7">
+<div class="block-head"><span class="num">07</span><h2>Cómo se describe cada producto</h2></div>
+<div class="field"><label for="atributos">Qué datos necesita ver un cliente para decidir <span class="req" aria-hidden="true">*</span></label><p class="help">Por ejemplo: talle, color, modelo, capacidad, estado, sabor, medidas.</p><textarea id="atributos" name="atributos" rows="3" required></textarea></div>
+<div class="field"><label for="filtros">Por cuáles de esos datos quiere filtrar el cliente cuando busca <span class="req" aria-hidden="true">*</span></label><textarea id="filtros" name="filtros" rows="3" required></textarea></div>
+<fieldset class="field"><legend>Vendés productos… <span class="req" aria-hidden="true">*</span></legend><div class="choices"><label class="choice"><input type="radio" name="condicion" value="Nuevos" required><span>Nuevos</span></label><label class="choice"><input type="radio" name="condicion" value="Usados"><span>Usados</span></label><label class="choice"><input type="radio" name="condicion" value="Ambos"><span>Ambos</span></label></div></fieldset>
+<div class="field"><label for="ocultos">Datos que nunca se tienen que mostrar</label><p class="help">La columna &quot;Publicar&quot; de la planilla los oculta.</p><textarea id="ocultos" name="ocultos" rows="3" placeholder="Ej. costo, proveedor, margen"></textarea></div>
+</section>
+<section class="block" id="s8">
+<div class="block-head"><span class="num">08</span><h2>Precios</h2></div>
+<fieldset class="field"><legend>Precios en… <span class="req" aria-hidden="true">*</span></legend><div class="choices"><label class="choice"><input type="radio" name="moneda" value="Pesos" required><span>Pesos</span></label><label class="choice"><input type="radio" name="moneda" value="Dólares"><span>Dólares</span></label><label class="choice"><input type="radio" name="moneda" value="Dólares y también en pesos con un tipo de cambio que actualizo"><span>Dólares y también en pesos con un tipo de cambio que actualizo</span></label></div></fieldset>
+<div class="field"><label for="precios_medio">Tenés precios distintos por medio de pago (efectivo, transferencia, tarjeta, cuotas)?</label><textarea id="precios_medio" name="precios_medio" rows="2" placeholder="Opcional"></textarea></div>
+</section>
+<section class="block" id="s9">
+<div class="block-head"><span class="num">09</span><h2>Fotos</h2></div>
+<fieldset class="field"><legend>Cada producto tiene foto propia o usás fotos de referencia por modelo? <span class="req" aria-hidden="true">*</span></legend><div class="choices"><label class="choice"><input type="radio" name="fotos_tipo" value="Foto propia" required><span>Foto propia</span></label><label class="choice"><input type="radio" name="fotos_tipo" value="Foto de referencia"><span>Foto de referencia</span></label><label class="choice"><input type="radio" name="fotos_tipo" value="Mezcla"><span>Mezcla</span></label></div></fieldset>
+<div class="field"><label for="fotos_donde">Dónde están hoy las fotos</label><input type="text" id="fotos_donde" name="fotos_donde" placeholder="Drive, Instagram, el teléfono…"></div>
+</section>
+<section class="block" id="s10">
+<div class="block-head"><span class="num">10</span><h2>Venta</h2></div>
+<fieldset class="field"><legend>Cómo sigue la venta después de que te escriben</legend><div class="choices"><label class="choice"><input type="checkbox" name="como_sigue[]" value="Coordino por chat"><span>Coordino por chat</span></label><label class="choice"><input type="checkbox" name="como_sigue[]" value="Retiran en el local"><span>Retiran en el local</span></label><label class="choice"><input type="checkbox" name="como_sigue[]" value="Hago envíos"><span>Hago envíos</span></label><label class="choice other"><input type="checkbox" name="como_sigue[]" value="Otro"><span>Otro</span><input type="text" name="como_sigue_otro" class="other-text" placeholder="Cuál"></label></div></fieldset>
+<fieldset class="field"><legend>Medios de pago que aceptás</legend><div class="choices"><label class="choice"><input type="checkbox" name="medios_pago[]" value="Efectivo"><span>Efectivo</span></label><label class="choice"><input type="checkbox" name="medios_pago[]" value="Transferencia"><span>Transferencia</span></label><label class="choice"><input type="checkbox" name="medios_pago[]" value="Mercado Pago"><span>Mercado Pago</span></label><label class="choice"><input type="checkbox" name="medios_pago[]" value="Tarjeta"><span>Tarjeta</span></label><label class="choice"><input type="checkbox" name="medios_pago[]" value="Cripto"><span>Cripto</span></label><label class="choice other"><input type="checkbox" name="medios_pago[]" value="Otro"><span>Otro</span><input type="text" name="medios_pago_otro" class="other-text" placeholder="Cuál"></label></div></fieldset>
+<div class="field"><label for="envios">Zonas de envío y cómo se cobran</label><textarea id="envios" name="envios" rows="2" placeholder="Opcional"></textarea></div>
+<div class="field"><label for="mensaje_whatsapp">Mensaje precargado por producto</label><p class="help">Te dejamos una propuesta. Cambiala si querés.</p><textarea id="mensaje_whatsapp" name="mensaje_whatsapp" rows="2">Hola, estoy viendo el catálogo y me interesa [producto, con sus datos]...</textarea></div>
+</section>
+<section class="block" id="s11">
+<div class="block-head"><span class="num">11</span><h2>Mantenimiento</h2></div>
+<label class="confirm"><input type="checkbox" name="acepta_mantenimiento" value="Sí" required><span>Entiendo que el mantenimiento mensual es obligatorio y que, si se cancela, el catálogo se apaga.</span></label>
+</section>
+<section class="block" id="s12">
+<div class="block-head"><span class="num">12</span><h2>Cómo medimos el antes</h2></div>
+<p class="note">Con esto vamos a poder mostrarte la diferencia después del lanzamiento.</p>
+<div class="field"><label for="consultas_semana">Cuántas consultas por WhatsApp o Instagram recibís en una semana normal <span class="req" aria-hidden="true">*</span></label><select id="consultas_semana" name="consultas_semana" required><option value="" disabled selected>Elegí una opción</option><option>Menos de 10</option><option>Entre 10 y 30</option><option>Entre 30 y 60</option><option>Más de 60</option><option>No sé</option></select></div>
+<div class="field"><label for="preguntas_frecuentes">Qué preguntas te hacen más seguido antes de comprar o contratar <span class="req" aria-hidden="true">*</span></label><textarea id="preguntas_frecuentes" name="preguntas_frecuentes" rows="3" required></textarea></div>
+</section>
+<section class="block" id="s13">
+<div class="block-head"><span class="num">13</span><h2>Fotos, textos y cierre</h2></div>
+
+<div class="guide">
+  <p class="guide-title">Fotos</p>
+  <ul>
+    <li>JPG o PNG, en la mejor calidad que tengas. Nada de capturas de pantalla ni fotos bajadas de WhatsApp: pierden calidad.</li>
+    <li>Productos: fondo liso y claro, luz natural de frente, el producto centrado y entero. Misma posición y fondo para todos.</li>
+    <li>Vos o tu equipo: de frente, fondo prolijo, buena luz. Una foto tuya es la que más confianza genera.</li>
+    <li>Tu lugar o tus trabajos: de 3 a 6 fotos de tu espacio o de trabajos terminados.</li>
+    <li>Si no tenés fotos, avisanos: la producción de fotos es un adicional.</li>
+  </ul>
+  <p class="guide-title">Textos</p>
+  <ul>
+    <li>Escribí como le hablarías a un cliente, sin vueltas. Nosotros ordenamos y ajustamos el estilo.</li>
+    <li>Producto o servicio: una o dos frases. Qué es y para quién.</li>
+    <li>Sobre vos: entre 3 y 6 líneas.</li>
+    <li>Si preferís que escribamos nosotros, avisanos: la redacción es un adicional.</li>
+  </ul>
+</div>
+
+<div class="field"><label for="carpeta_link">Link a la carpeta con tus fotos y textos</label><p class="help">Nombrá cada archivo igual que el ítem o la sección.</p><input type="text" id="carpeta_link" name="carpeta_link" placeholder="https:// (si ya la tenés)"></div>
+<div class="field"><label for="comentarios">Algo más que quieras que sepamos</label><textarea id="comentarios" name="comentarios" rows="3" placeholder="Opcional"></textarea></div>
+<label class="confirm"><input type="checkbox" name="confirma_respuestas" value="Sí" required><span>Confirmo que lo que respondí en este formulario es lo que necesito para mi catálogo.</span></label>
+<label class="confirm"><input type="checkbox" name="confirma_garantia" value="Sí" required><span>Entiendo que, durante los 15 días de garantía, los ajustes sin costo son sobre lo que respondí acá. Los cambios que vayan más allá se cotizan aparte o entran en el mantenimiento.</span></label>
+</section>
+    <div class="submit-row">
+      <button type="submit">Enviar formulario</button>
+      <p class="help">Al enviarlo te escribimos para coordinar la sesión de 30 minutos y arrancar con la producción.</p>
+    </div>
+  </form>
+</main>
+
+<footer class="foot"><span>NM COMMERCE</span><span>Ordenamos el sistema para que el negocio venda con menos fricción.</span></footer>
+<script src="/formulario/formulario.js"></script>
+</body>
+</html>
